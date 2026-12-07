@@ -1,1 +1,75 @@
-index
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>smog2.com</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 25px;
+    }
+
+    .sphere {
+      width: 115px;
+      height: 115px;
+      min-width: 115px;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle at 35% 30%,
+        #ffad45,
+        #ff7900 55%,
+        #c94c00
+      );
+      border: 3px solid #063dff;
+      box-shadow: 0 0 15px #063dff;
+    }
+
+    h1 {
+      color: #0645d8;
+      font-family: Georgia, serif;
+      font-size: clamp(28px, 6vw, 48px);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 420px) {
+      .container {
+        gap: 14px;
+      }
+
+      .sphere {
+        width: 80px;
+        height: 80px;
+        min-width: 80px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <div class="sphere"></div>
+    <h1>smog2.com</h1>
+  </main>
+</body>
+</html>
